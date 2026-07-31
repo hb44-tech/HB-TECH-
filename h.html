@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website developer</title>
+
+    
+</head>
+<body>
+    <h1>WELCOME TO MY WEB CREATION WEBSITE </h1>
+           <h1>                Hb Tech</h1>
+    
+    <style>
+        body { background-color:black ;  }
+         body {color :white;
+            
+        }
+    </style>
+    
+    <p>Hi, I'm Hb, a web designer and developer from Nigeria.</p>
+    
+    <h1>what i do.</h1>
+    
+  <p>
+
+I build clean, professional, and reliable websites for small businesses. My goal is to help businesses establish a strong online presence with websites that are attractive, easy to use, mobile-friendly, and designed to earn customers' trust.</p>
+
+<p>Every website I create is clean, fast, mobile-friendly, and easy to navigate, helping businesses build trust and attract more customers.
+
+My focus is on creating websites that not only look great but also deliver results. Whether you need a business website, portfolio, landing page, or personal website, I'm committed to providing high-quality work with attention to detail.
+
+I believe every business deserves a strong online presence, and I'm dedicated to helping my clients stand out with websites that are both visually appealing and functional.</p>
+
+<h2>Why Every Business Needs a Website🤔 </h2>
+
+No business is too small to have an online presence. A professional website helps customers discover your business, learn about your products or services, and contact you with confidence.
+
+A website is available 24 hours a day, allowing people to find information about your business anytime, even when you're not working. It also builds credibility, showcases what you offer, and helps your business reach more potential customers beyond your local area.
+
+Whether you're just starting out or growing your business, having a website is an investment in your future. It shows that your business is serious, trustworthy, and ready to serve customers in today's digital world.
+
+
+<h3>Let's Build Your Online Presence</h3>
+
+<p>Your business deserves to be seen, trusted, and remembered. Whether you're starting a new business or looking to grow an existing one, a professional website can make a lasting difference.
+
+I'm here to help you create a website that reflects your brand, connects with your customers, and supports your business goals.
+
+Ready to get started? Contact me today, and let's build a website that helps your business grow.</p>
+
+<section class="gallery">
+
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Restaurant Website">
+
+
+</section>
+
+<p>Grow your business today with hbtech. </p>
+
+
+<h3>Your trusted web developer</h3>
+
+
+
+
+
+
+<section class="contact">
+    <h2>GET STARTED TODAY 👇 </h2>
+
+    <input type="text" id="name" placeholder="Name">
+
+    <textarea id="message" placeholder="Describe what you want..." rows="6"></textarea>
+
+    <button onclick="sendMessage()">Send to WhatsApp</button>
+</section>
+
+<script>
+function sendMessage() {
+    let name = document.getElementById("name").value;
+    let message = document.getElementById("message").value;
+
+    let text = "Hello Hb!%0A%0A"
+             + "Name: " + encodeURIComponent(name)
+             + "%0AComment: " + encodeURIComponent(message);
+
+    window.open("https://wa.me/2349028145411?text=" + text, "_blank");
+}
+</script>
+
+<style>
+.contact{
+    max-width:600px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact button{
+    width:100%;
+    padding:12px;
+    background:#25D366;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+
+<h2>Drop a like</h2>
+
+<div class="like-box">
+  <button id="likeBtn">🤍 Like</button>
+  <p><span id="likeCount">0</span> Likes</p>
+</div>
+
+<style>
+.like-box{
+    text-align:center;
+    margin:30px 0;
+}
+
+#likeBtn{
+    background:#ff4d6d;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+#likeBtn:disabled{
+    background:#999;
+    cursor:not-allowed;
+}
+</style>
+
+<script>
+let likes = 0;
+let liked = false;
+
+document.getElementById("likeBtn").onclick = function(){
+
+    if(liked) return;
+
+    likes++;
+    liked = true;
+
+    document.getElementById("likeCount").textContent = likes;
+    this.innerHTML = "❤️ Liked";
+    this.disabled = true;
+};
+</script>
+
+
+
+
+    
+    
+    
+    
+   
